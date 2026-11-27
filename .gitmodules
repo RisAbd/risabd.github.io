@@ -8,3 +8,6 @@
 	path = syncronized
 	url = https://github.com/RisAbd/synchronized.git
 	branch = github.io
+[submodule "quran-hafizosman"]
+	path = quran-hafizosman
+	url = https://github.com/RisAbd/quran-hafizosman.git
