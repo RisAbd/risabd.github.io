@@ -11,3 +11,6 @@
 [submodule "kuran-hafizosman"]
 	path = kuran-hafizosman
 	url = https://github.com/RisAbd/kuran-hafizosman.git
+[submodule "kuran-husrev"]
+	path = kuran-husrev
+	url = https://github.com/RisAbd/kuran-husrev.git
